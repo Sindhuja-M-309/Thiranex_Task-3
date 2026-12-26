@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To-Do List | Sindhuja M</title>
+<meta name="description" content="A to-do list app with add, edit, delete, filtering and automatic saving in your browser.">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>My tasks</h1>
+  <form id="form">
+    <label for="input">New task</label>
+    <div class="row"><input id="input" autocomplete="off" maxlength="200" required><button type="submit">Add task</button></div>
+  </form>
+  <div class="row" id="filters" role="group" aria-label="Filter tasks">
+    <button type="button" data-filter="all">All</button>
+    <button type="button" data-filter="active">Active</button>
+    <button type="button" data-filter="completed">Completed</button>
+  </div>
+  <ul id="list"></ul>
+  <p id="empty"></p>
+  <div class="row foot"><span id="count" aria-live="polite"></span><button type="button" id="clear">Clear completed</button></div>
+  <p id="warn" role="alert"></p>
+</main>
+</body>
+</html>
